@@ -223,7 +223,7 @@ candyAudio.play()
 
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./serviceworker.js")
+    navigator.serviceWorker.register("./service-worker.js")
       .catch((error) => {
         console.error("Error al registrar el Service Worker:", error);
       });
