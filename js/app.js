@@ -213,9 +213,19 @@ soundToggle.addEventListener("click", async () => {
 });
 
 document.querySelector("#year").textContent = new Date().getFullYear();
+
 renderCatalog();
 renderCart();
-candyAudio.play().then(() => syncSoundButton(true)).catch(() => syncSoundButton(false));
+
+candyAudio.play()
+  .then(() => syncSoundButton(true))
+  .catch(() => syncSoundButton(false));
+
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
-  window.addEventListener("load", () => navigator.serviceWorker.register("service-worker.js").catch(() => {}));
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./serviceworker.js")
+      .catch((error) => {
+        console.error("Error al registrar el Service Worker:", error);
+      });
+  });
 }
