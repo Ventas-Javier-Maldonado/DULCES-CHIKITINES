@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7255c7">
+  <title>Inventario | Chikitines</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="admin.html"><span class="brand-mark">C</span><span><strong>Chikitines</strong><small>Panel de administración</small></span></a>
+      <div class="side-label">MENÚ PRINCIPAL</div>
+      <nav class="side-nav" aria-label="Administración">
+        <a class="nav-link" href="admin.html"><span class="nav-icon">⌂</span>Inicio</a>
+        <a class="nav-link " href="admin-productos.html"><span class="nav-icon">▦</span>Productos</a>
+        <a class="nav-link active" href="admin-inventario.html"><span class="nav-icon">▤</span>Inventario</a>
+        <a class="nav-link " href="admin-promociones.html"><span class="nav-icon">✳</span>Promociones</a>
+        <a class="nav-link " href="admin-historial.html"><span class="nav-icon">◷</span>Historial</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">?</span><strong>¿Necesitas ayuda?</strong><p>Consulta el apoyo de Barrio Digital.</p></div><a class="store-link" href="index.html">← Volver al catálogo</a></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuButton" type="button" aria-label="Abrir menú">☰</button><div><span class="top-kicker">DULCERÍA Y MÁS…</span><strong>Inventario</strong></div><div class="top-actions"><span class="status-dot"></span><span class="status-text">Panel de trabajo</span><span class="avatar">CH</span></div></header>
+      <section class="page-content">
+        <div class="breadcrumb"><a href="admin.html">Inicio</a><span>/</span>Inventario</div>
+        <div class="welcome-row"><div><p class="eyebrow">EXISTENCIAS</p><h1>Inventario</h1><p class="muted">Controla las existencias de tu negocio.</p></div><a class="secondary-button" href="admin.html">← Volver al inicio</a></div>
+        <div class="notice-banner"><span class="notice-icon">✦</span><div><strong>Sección preparada</strong><p>Aquí se consultarán existencias y movimientos. Los cambios de stock se habilitarán cuando esté conectada la base de Inventario.</p></div></div>
+        <div class="metric-grid"><article class="metric-card"><span>Productos controlados</span><strong>—</strong><small>Se mostrará al conectar Inventario</small></article><article class="metric-card"><span>Existencias bajas</span><strong>—</strong><small>Alertas de stock</small></article><article class="metric-card"><span>Movimientos de hoy</span><strong>—</strong><small>Entradas y salidas</small></article></div>
+<div class="work-card"><div class="work-card-head"><div><h2>Registrar movimiento</h2><p>Registra entradas o salidas de mercancía.</p></div><span class="work-symbol">▤</span></div><form class="demo-form"><div class="form-grid"><label>Producto<select disabled><option>Seleccionar producto</option></select></label><label>Tipo de movimiento<select disabled><option>Entrada o salida</option><option>Entrada</option><option>Salida</option></select></label><label>Cantidad<input type="number" placeholder="0" disabled></label><label>Motivo<input placeholder="Compra, merma, ajuste…" disabled></label></div><button class="primary-button" type="button" disabled>Registrar movimiento</button></form></div>
+<div class="work-card"><div class="work-card-head"><div><h2>Existencias</h2><p>Consulta el stock por producto.</p></div></div><div class="empty-panel"><span>▤</span><strong>El inventario aparecerá aquí</strong><p>Los niveles y movimientos se consultarán desde Barrio Digital Inventario.</p></div></div>
+        <footer class="admin-footer">Dulcería y más… Los Chikitines <span>Administración · Barrio Digital</span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="admin.js" defer></script>
+</body>
+</html>

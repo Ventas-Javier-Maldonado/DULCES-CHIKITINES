@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7255c7">
+  <title>Promociones | Chikitines</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="admin.html"><span class="brand-mark">C</span><span><strong>Chikitines</strong><small>Panel de administración</small></span></a>
+      <div class="side-label">MENÚ PRINCIPAL</div>
+      <nav class="side-nav" aria-label="Administración">
+        <a class="nav-link" href="admin.html"><span class="nav-icon">⌂</span>Inicio</a>
+        <a class="nav-link " href="admin-productos.html"><span class="nav-icon">▦</span>Productos</a>
+        <a class="nav-link " href="admin-inventario.html"><span class="nav-icon">▤</span>Inventario</a>
+        <a class="nav-link active" href="admin-promociones.html"><span class="nav-icon">✳</span>Promociones</a>
+        <a class="nav-link " href="admin-historial.html"><span class="nav-icon">◷</span>Historial</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">?</span><strong>¿Necesitas ayuda?</strong><p>Consulta el apoyo de Barrio Digital.</p></div><a class="store-link" href="index.html">← Volver al catálogo</a></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuButton" type="button" aria-label="Abrir menú">☰</button><div><span class="top-kicker">DULCERÍA Y MÁS…</span><strong>Promociones</strong></div><div class="top-actions"><span class="status-dot"></span><span class="status-text">Panel de trabajo</span><span class="avatar">CH</span></div></header>
+      <section class="page-content">
+        <div class="breadcrumb"><a href="admin.html">Inicio</a><span>/</span>Promociones</div>
+        <div class="welcome-row"><div><p class="eyebrow">OFERTAS</p><h1>Promociones</h1><p class="muted">Prepara ofertas y novedades para tus clientes.</p></div><a class="secondary-button" href="admin.html">← Volver al inicio</a></div>
+        <div class="notice-banner"><span class="notice-icon">✦</span><div><strong>Sección preparada</strong><p>Aquí se administrarán las promociones que después se mostrarán en el catálogo público.</p></div></div>
+        <div class="work-card"><div class="work-card-head"><div><h2>Crear promoción</h2><p>Prepara una oferta para mostrar en el catálogo.</p></div><span class="work-symbol">✳</span></div><form class="demo-form"><div class="form-grid"><label>Nombre de la promoción<input placeholder="Ej. Oferta de temporada" disabled></label><label>Producto relacionado<select disabled><option>Seleccionar producto</option></select></label><label>Precio promocional<input placeholder="$0.00" disabled></label><label>Fecha de inicio<input type="date" disabled></label><label>Fecha de término<input type="date" disabled></label><label class="full">Descripción<textarea rows="3" placeholder="Describe la promoción…" disabled></textarea></label></div><button class="primary-button" type="button" disabled>Guardar promoción</button></form></div>
+<div class="work-card"><div class="work-card-head"><div><h2>Promociones activas</h2><p>Las ofertas vigentes se mostrarán aquí.</p></div></div><div class="empty-panel"><span>✳</span><strong>Aún no hay promociones conectadas</strong><p>La información se publicará en el catálogo cuando esté lista la integración.</p></div></div>
+        <footer class="admin-footer">Dulcería y más… Los Chikitines <span>Administración · Barrio Digital</span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="admin.js" defer></script>
+</body>
+</html>

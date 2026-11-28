@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7255c7">
+  <title>Productos | Chikitines</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-layout">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="admin.html"><span class="brand-mark">C</span><span><strong>Chikitines</strong><small>Panel de administración</small></span></a>
+      <div class="side-label">MENÚ PRINCIPAL</div>
+      <nav class="side-nav" aria-label="Administración">
+        <a class="nav-link" href="admin.html"><span class="nav-icon">⌂</span>Inicio</a>
+        <a class="nav-link active" href="admin-productos.html"><span class="nav-icon">▦</span>Productos</a>
+        <a class="nav-link " href="admin-inventario.html"><span class="nav-icon">▤</span>Inventario</a>
+        <a class="nav-link " href="admin-promociones.html"><span class="nav-icon">✳</span>Promociones</a>
+        <a class="nav-link " href="admin-historial.html"><span class="nav-icon">◷</span>Historial</a>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span class="help-icon">?</span><strong>¿Necesitas ayuda?</strong><p>Consulta el apoyo de Barrio Digital.</p></div><a class="store-link" href="index.html">← Volver al catálogo</a></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuButton" type="button" aria-label="Abrir menú">☰</button><div><span class="top-kicker">DULCERÍA Y MÁS…</span><strong>Productos</strong></div><div class="top-actions"><span class="status-dot"></span><span class="status-text">Panel de trabajo</span><span class="avatar">CH</span></div></header>
+      <section class="page-content">
+        <div class="breadcrumb"><a href="admin.html">Inicio</a><span>/</span>Productos</div>
+        <div class="welcome-row"><div><p class="eyebrow">CATÁLOGO</p><h1>Productos</h1><p class="muted">Administra los productos de tu dulcería.</p></div><a class="secondary-button" href="admin.html">← Volver al inicio</a></div>
+        <div class="notice-banner"><span class="notice-icon">✦</span><div><strong>Sección preparada</strong><p>Aquí se mostrará el catálogo administrable. La conexión y la carga de productos se activarán al enlazar la base de Catálogos.</p></div></div>
+        <div class="work-card"><div class="work-card-head"><div><h2>Registrar producto</h2><p>Completa los datos principales del producto.</p></div><span class="work-symbol">▦</span></div>
+<form class="demo-form"><div class="form-grid"><label>Nombre del producto<input placeholder="Ej. Paleta de caramelo" disabled></label><label>Categoría<select disabled><option>Seleccionar categoría</option><option>Sonric’s</option><option>Dulces mexicanos</option></select></label><label>Presentación<input placeholder="Ej. Bolsa con 10 piezas" disabled></label><label>Precio menudeo<input placeholder="$0.00" disabled></label><label>Precio mayoreo<input placeholder="$0.00" disabled></label><label>Mínimo de mayoreo<input placeholder="Ej. 6" disabled></label><label class="full">Fotografía<input type="file" disabled></label></div><button class="primary-button" type="button" disabled>Guardar producto</button></form></div>
+<div class="work-card"><div class="work-card-head"><div><h2>Productos registrados</h2><p>Los productos aparecerán aquí al conectar Catálogos.</p></div><span class="count-pill">Pendiente de conexión</span></div><div class="empty-panel"><span>▦</span><strong>Tu lista de productos aparecerá aquí</strong><p>Esta pantalla conservará los productos del catálogo y permitirá editarlos.</p></div></div>
+        <footer class="admin-footer">Dulcería y más… Los Chikitines <span>Administración · Barrio Digital</span></footer>
+      </section>
+    </main>
+  </div>
+  <script src="admin.js" defer></script>
+</body>
+</html>
