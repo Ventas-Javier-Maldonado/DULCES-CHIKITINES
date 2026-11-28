@@ -1,4 +1,4 @@
-const CACHE_NAME = "chikitines-catalogo-v7";
+const CACHE_NAME = "chikitines-catalogo-v8";
 
 const CORE_FILES = [
   "./",
